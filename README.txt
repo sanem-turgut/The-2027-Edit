@@ -1,24 +1,16 @@
-THE 2027 EDIT V3 - UPDATE INSTRUCTIONS
+THE 2027 EDIT v3.1
 
-IMPORTANT: Back up first!
-On your existing v2 iPhone app: Year > Download JSON backup.
-Keep this file safe before uploading v3.
+IMPORTANT: FIRST back up existing app records: Year > Download JSON backup.
 
-UPDATE EXISTING GITHUB PAGES REPOSITORY
-1. Open your existing The-2027-Edit repository on GitHub in Safari.
-2. Code > Add file > Upload files (or upload existing file).
-3. Upload ALL files in this ZIP, extracted first, to the REPOSITORY ROOT.
-4. If GitHub says a file already exists, choose the option to replace/overwrite it. Do not create a subfolder.
-5. Commit changes to main.
-6. Wait for GitHub Pages to deploy; reload the app. The same Home Screen icon should continue to work.
-7. If old styling persists, close and reopen, or refresh the GitHub Pages URL in Safari.
+This is an update for the SAME GitHub Pages repository, not a new app.
+Extract ZIP. Upload all files to the root of the existing GitHub repository and commit to main. Do not upload the ZIP itself.
+Wait for GitHub Pages deployment. Reload the website, then reopen the installed Home Screen app.
+Do not delete the installed app or clear Safari website data until records are verified.
 
-DATA
-v3 uses the SAME localStorage key as v2: sanem-2027-edit-v2.
-Existing entries should remain on the SAME installed app/browser context.
-However, Safari and Home Screen storage can differ, so do not rely on automatic migration.
-Use Year > Restore backup if your existing records do not appear.
-Do not delete the old Home Screen app until the new version and your data are confirmed.
+v3.1 uses the same localStorage key as v2 and v3: sanem-2027-edit-v2.
+The Today page shows the selected date, supports selecting a 2026 or 2027 date, and keeps daily entries separate.
+The Year page switches between 2026 Soft Reset and 2027 Wrapped.
+Books finished are counted in 2027 only when their completion date is in 2027. Savings totals are cumulative across years.
+Existing entries without dates may not appear in year-specific summaries; they remain in their lists.
 
-Poppins loads from Google Fonts when online, with iPhone system-font fallback offline.
-The app uses local storage, no cloud sync, and no account.
+Poppins loads online from Google Fonts, with system-font fallback when offline.
